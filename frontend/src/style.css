@@ -1,0 +1,6 @@
+:root { font-family: Inter, system-ui, sans-serif; color: #172033; background: #f4f7fb; }
+body { margin: 0; } main { max-width: 760px; margin: 0 auto; padding: 2rem; }
+header { background: #172033; color: white; padding: 2rem; border-radius: 16px; } h1 { margin: 0; } nav { margin-top: 1.5rem; }
+button, input { font: inherit; padding: .8rem 1rem; margin: .4rem; border: 1px solid #ccd4e0; border-radius: 8px; }
+button { cursor: pointer; } .primary { background: #2764d8; color: white; border: 0; } section { background: white; margin-top: 1.5rem; padding: 2rem; border-radius: 16px; box-shadow: 0 4px 20px #17203312; }
+input:not([type=file]) { display: block; width: calc(100% - 2rem); } .result { margin: 1.5rem 0; padding: 1rem; font-size: 1.3rem; font-weight: 700; border-radius: 8px; text-transform: capitalize; } .ok { color: #17653a; background: #dff7e9; } .bad { color: #8d2929; background: #ffe5e5; } .message { padding: 1rem; background: #fff4d6; border-radius: 8px; } svg { margin: 1rem; }

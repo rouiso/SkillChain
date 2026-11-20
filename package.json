@@ -1,0 +1,11 @@
+{
+  "name": "certichain",
+  "private": true,
+  "workspaces": ["blockchain", "backend", "frontend"],
+  "scripts": {
+    "test": "npm run test --workspace blockchain",
+    "compile": "npm run compile --workspace blockchain",
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:frontend": "npm run dev --workspace frontend"
+  }
+}
