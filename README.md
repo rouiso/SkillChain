@@ -150,3 +150,4 @@ hardhat.config.js           Solidity and optional Sepolia configuration
 ## Scope and limitations
 
 This is an educational prototype, not a production credential system or a security audit. It does not independently establish a learner's identity or the quality of an issuer's assessment. Blockchain data is public and immutable; revocation changes validity but does not erase the original record.
+
