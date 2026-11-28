@@ -6,6 +6,10 @@ This repository implements the requirements in `Cahier des charges.pdf`: provide
 
 > **Safety:** Use Sepolia test ETH and a dedicated test wallet only. Never enter a wallet private key or recovery phrase in the web interface or commit credentials.
 
+## Presentation and technical discussion
+
+The project includes a French presentation and oral-defense guide in [`PRESENTATION.md`](./PRESENTATION.md). It covers the application demonstration, architecture and implementation decisions, responsible use of generative AI, and example technical questions with answers. Use it to prepare the presentation and exchange; be ready to explain and defend the choices in your own words.
+
 ## Features
 
 - **Administrator:** authorize and deactivate training providers.
